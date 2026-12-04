@@ -1,13 +1,13 @@
 {
-    "version": "2026.3-263.7307.215",
+    "version": "2026.3.1-263.8311.189",
     "description": "Cross-Platform IDE for PHP by JetBrains.",
     "homepage": "https://www.jetbrains.com/phpstorm/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.jetbrains.com/store/license.html"
     },
-    "url": "https://download.jetbrains.com/webide/PhpStorm-2026.3.exe#/dl.7z",
-    "hash": "88eeba9228e18ec118b6e7a8c5aa7bcc1c4e38182a421c8219061f0a926b2ace",
+    "url": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1.exe#/dl.7z",
+    "hash": "ca9d1aa135c391b7a7959b4b2fd189c52a5048f01d7da94c920d5bfdea0a5a65",
     "extract_to": "IDE",
     "installer": {
         "script": [
