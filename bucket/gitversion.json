@@ -1,10 +1,10 @@
 {
-    "version": "7.0.0",
+    "version": "7.0.1",
     "description": "Easy Semantic Versioning for projects using Git.",
     "homepage": "https://github.com/GitTools/GitVersion",
     "license": "MIT",
-    "url": "https://packages.chocolatey.org/GitVersion.Portable.7.0.0.nupkg",
-    "hash": "4e857b8dbd2b8e79d603d581c1553242584ce2645bb303b2ea0eaa9db0b978df",
+    "url": "https://packages.chocolatey.org/GitVersion.Portable.7.0.1.nupkg",
+    "hash": "dfdd0a95df9ae94b6763adddd3bb23568bf46250116aaaba0916e3e6f04f832e",
     "extract_dir": "tools",
     "bin": "GitVersion.exe",
     "checkver": {
