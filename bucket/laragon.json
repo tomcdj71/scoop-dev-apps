@@ -1,10 +1,10 @@
 {
-    "version": "8.10.0",
+    "version": "8.11.0",
     "description": "Universal development environment for PHP, Node.js, Python, Java, Go, and Ruby.",
     "homepage": "https://laragon.org/",
     "license": "MIT",
-    "url": "https://github.com/leokhoa/laragon/releases/download/8.10.0/laragon-portable.zip",
-    "hash": "8b2358329636b148cc47c1e97d284b238a54169b79a7da5939a5ec5ba919281e",
+    "url": "https://github.com/leokhoa/laragon/releases/download/8.11.0/laragon-portable.zip",
+    "hash": "11a16f5307165aa8b2ec84a542f7c1741bcef458b7f649d7fc4826891404de36",
     "shortcuts": [
         [
             "laragon.exe",
